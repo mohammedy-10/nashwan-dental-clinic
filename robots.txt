@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohammedy-10.github.io/-nashwan-dental-clinic/sitemap.xml
+Sitemap: https://mohammedy-10.github.io/nashwan-dental-clinic/sitemap.xml
